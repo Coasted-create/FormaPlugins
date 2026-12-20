@@ -16,6 +16,12 @@ Install **Forma**, **Forma Closet**, or both from this custom repository. Each w
 | Forma | `/forma` | Customize+ 2.2.1.3 |
 | Forma Closet | `/formacloset` | Penumbra and Glamourer |
 
-Forma edits your own character in the live game. Use `/forma stop` to end a preview. The initial build targets game version `2026.11.25.0000.0000`. Forma Closet previews outfits and lets you adjust the underlying equipment and mod settings. Use **Revert** to end a try-on. **Keep** changes your active collection. Optional assistant connections are off by default.
+Forma edits your own character in the live game. Use `/forma stop` to end a preview. This build targets game version `2026.11.25.0000.0000`. Forma Closet previews outfits and lets you adjust the underlying equipment and mod settings. Use **Revert** to end a try-on. **Keep** changes your active collection. Optional assistant connections are off by default.
+
+## Pair the plugins
+
+Save a whole-character preset in [Forma](https://github.com/Coasted-create/Forma), then open `/forma closet` and enable wardrobe access. In [Forma Closet](https://github.com/Coasted-create/FormaCloset), use `/formacloset studio` to choose the preset on an outfit. **Try on** previews both. **Save** records the look for later. **Keep** asks for confirmation before changing equipment, mod settings and the shape worn by Forma. **Revert** ends the preview.
+
+For a single assistant connection, open `/formacloset setup`. You can grant optional access to saved shapes, character views and shape edits separately. Views and edits also require an active Forma editor with matching permissions. In-game verification is still pending for this release. See the [Forma checklist](https://github.com/Coasted-create/Forma/blob/main/docs/IN_GAME_TEST.md) and [Closet test report](https://github.com/Coasted-create/FormaCloset/blob/main/docs/TESTING.md).
 
 These are third-party development builds for Windows x64 and Dalamud API 15. Both ZIPs include license and attribution notices for the original projects and contributors. Neither plugin is affiliated with Square Enix.
