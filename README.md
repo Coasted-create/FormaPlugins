@@ -1,0 +1,21 @@
+# Forma plugins for Dalamud
+
+Install **Forma**, **Forma Closet**, or both from this custom repository. Each works independently.
+
+1. Open `/xlsettings` → **Experimental** → **Custom Plugin Repositories**. Paste the following URL, click **+**, enable the entry and save.
+
+   ```text
+   https://raw.githubusercontent.com/Coasted-create/FormaPlugins/main/repo.json
+   ```
+
+2. Enable the dependencies for your chosen plugin. If you have a development copy, disable it first to avoid loading two copies.
+3. Open `/xlplugins`, find the plugin and click **Install**. Right-click it and select **Always auto-update** to opt into automatic updates.
+
+| Plugin | Command | Dependencies |
+|---|---|---|
+| Forma | `/forma` | Customize+ 2.2.1.3 |
+| Forma Closet | `/formacloset` | Penumbra and Glamourer |
+
+Forma edits your own character in the live game. Use `/forma stop` to end a preview. The initial build targets game version `2026.11.25.0000.0000`. Forma Closet previews outfits and lets you adjust the underlying equipment and mod settings. Use **Revert** to end a try-on. **Keep** changes your active collection. Optional assistant connections are off by default.
+
+These are third-party development builds for Windows x64 and Dalamud API 15. Both ZIPs include license and attribution notices for the original projects and contributors. Neither plugin is affiliated with Square Enix.
