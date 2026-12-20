@@ -24,6 +24,8 @@ jobs:
           ref: main
       - name: Validate published packages
         shell: pwsh
+        env:
+          FEED_TOKEN: ${{ github.token }}
         run: ./.github/Refresh.ps1
       - name: Publish only the validated index
         run: |

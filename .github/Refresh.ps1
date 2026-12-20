@@ -3,6 +3,7 @@
 param([string]$Output = "$PSScriptRoot/../repo.json")
 $ErrorActionPreference='Stop'
 $headers=@{'User-Agent'='Forma-Dalamud-Feed';Accept='application/vnd.github+json'}
+if ($env:FEED_TOKEN) { $headers.Authorization="Bearer $env:FEED_TOKEN" }
 $previous=Get-Content -LiteralPath $Output -Raw | ConvertFrom-Json -AsHashtable
 $list=foreach($name in 'Forma','FormaCloset'){
     $repo="Coasted-create/$name"
